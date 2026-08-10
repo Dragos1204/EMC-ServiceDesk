@@ -1,0 +1,28 @@
+# Laravel
+/vendor/
+/node_modules/
+/npm-debug.log
+/yarn-error.log
+
+# Environment
+.env
+.env.backup
+.env.production
+
+# Logs
+/storage/logs/*
+*.log
+
+# Cache
+/bootstrap/cache/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
